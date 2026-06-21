@@ -1,0 +1,7 @@
+raw_videos/
+cropped_videos/
+*.mp4
+*.avi
+*.mkv
+*.wav
+__pycache__/
